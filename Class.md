@@ -7,8 +7,10 @@ int apples;
 int oranges;
 
 public:
-int getApples ();
-int setApples ();
+int getApples  ();
+void setApples ();
+int getOranges ();
+void setOranges();
 
 };
 
