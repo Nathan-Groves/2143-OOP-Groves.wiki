@@ -3,6 +3,12 @@ One of the three main concepts of OOP. Specifically, it refers to the hiding of 
 ```
 
 class Car {
+private:
+int gas;
+
+public:
+
+int getGas();
 
 };
 
