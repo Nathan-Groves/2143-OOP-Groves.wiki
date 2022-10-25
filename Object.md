@@ -1,4 +1,4 @@
-An instance of an object, created and modified using the functions and constructors defined within a class definition.
+An instance of an class object, created and modified using the functions and constructors defined within a class definition.
 
 ```
 class Superhero {
