@@ -1,4 +1,15 @@
 An aggregate of data members and functions that may be used to create instances, or “objects” from using the class definition.
 
+```
+class Basket {
+private:
+int apples;
+int oranges;
 
-![This is an image](https://miro.medium.com/max/1200/1*axRkrkV0erk1dbNlTQ-q6g.png)
+public:
+int getApples ();
+int setApples ();
+
+};
+
+```
