@@ -12,6 +12,7 @@ void setMayoAmount(int m)
 {
 mayo = m;
 }
+
 };
 
 ```
