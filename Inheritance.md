@@ -6,6 +6,7 @@ string foundation;
 int landArea;
 int height;
 int occupants;
+
 public:
 void printHeight();
 
@@ -13,6 +14,7 @@ void printHeight();
 
 class Hotel: public Building {
 int occupants = 10;
+
 public:
 void printOccupants();
 
