@@ -1,0 +1,2 @@
+Refers to the characteristics in a program or Class that may be changed. In classes, attributes are often found in the private section.
+
