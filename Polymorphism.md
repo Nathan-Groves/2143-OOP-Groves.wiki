@@ -1,0 +1,3 @@
+Exists both as static and dynamic polymorphism, and allow for separate functionalities in same name functions using different parameters and definitions. Static polymorphism is seen in operator and function overloading. Dynamic polymorphism is made using the virtual keyword, and occurs during runtime as method overriding.
+
+![This is an image](https://pediaa.com/wp-content/uploads/2019/05/Difference-Between-Static-and-Dynamic-Polymorphism-in-Java-Comparison-Summary.jpg)
